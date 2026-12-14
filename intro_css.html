@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro CSS</title>
+    <style>
+        /* 
+            1. Tag Selector
+            2. Id Selector
+            3. Class Selector
+        */
+
+        /* Tag Selector */
+        h2 {
+            color: salmon;
+            font-size: 48px;
+        }
+
+        /* Id Selector */
+        #title-01{
+            color: antiquewhite;
+            text-align: right;
+        }
+
+        /* Class Selector */
+        .title-02{
+            color: blueviolet;
+        }
+
+        .text-format{
+            text-align: right;
+        }
+
+        .text-large{
+            font-size: 48px;
+        }
+
+        .text-medium{
+            font-size: 32px;
+        }
+
+        .text-small{
+            font-size: 24px;
+        }
+
+        .color-main{
+            color: blue;
+        }
+
+        .color-second{
+            color: green;
+        }
+    </style>
+    <link rel="stylesheet" href="intro_css.css">
+</head>
+<body>
+    <!-- Inline Style -->
+    <h1 style="color: green; font-size: 48px; text-align: center;">Purwadhika School</h1>
+
+    <!-- Internal Style -->
+    <h2>Job Connector Full Stack Web Development</h2>
+    <h3 id="title-01">Purwahika BSD</h3>
+    <h4 class="text-large color-second">BSD</h4>
+    <h5 style="color: #304B8E;">Hello World</h5>
+
+    <!-- External Style -->
+     <h1 id="al" class="text-large text-bold">Alfad</h1>
+</body>
+</html>

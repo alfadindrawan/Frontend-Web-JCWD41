@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro HTML</title>
+    <style>
+      table,
+      tr,
+      td {
+        border: 1px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Heading Text -->
+    <h1>Purwadhika</h1>
+    <h2>Purwadhika</h2>
+    <h3>Purwadhika</h3>
+    <h4>Purwadhika</h4>
+    <h5>Purwadhika</h5>
+    <h6>Purwadhika</h6>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. <br />
+      itaque molestiae numquam enim a sed aperiam. Natus esse tempora
+      voluptatum!
+    </p>
+
+    <!-- Text Formatting -->
+    <b>Purwadhika</b>
+    <i>Purwadhika</i>
+    <u>Purwadhika</u>
+    <mark>Purwadhika</mark>
+    <del>Purwadhika</del>
+
+    <!-- List-->
+
+    <!-- Unordered List Tag -> Lis penomoran -->
+    <ol>
+      <li>Anggur</li>
+      <li>Apel</li>
+      <li>Pisang</li>
+    </ol>
+
+    <!-- Ordered List Tag -> Lis bullet -->
+    <ul>
+      <li>Real Madrid</li>
+      <li>Barcelona</li>
+      <li>PSG</li>
+    </ul>
+
+    <!-- 
+    Colom -> baris/mendatar
+    Row -> kolom/menurun
+    -->
+    <div>
+      <table>
+        <thead>
+          <th>No</th>
+          <th>Nama</th>
+          <th>Alamat</th>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Alfad</td>
+            <td>Makassar</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td colspan="2">Aqram</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Ica</td>
+            <td>Jakarta</td>
+          </tr>
+          <tr>
+            <td rowspan="2">4</td>
+            <td rowspan="2">El</td>
+            <td>Bandung</td>
+          </tr>
+          <tr>
+            <td>Jogja</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <a href="https://www.google.com">Google</a>
+      <a href="./other.html" target="_blank">Halaman Lain</a>
+    </div>
+
+    <div>
+      <img
+        src="https://www.exoticcarhacks.com/wp-content/uploads/2024/02/uFcbfiuL-scaled.jpeg"
+        alt="Gambar mobil"
+        width="250px"
+        height="250px"
+      />
+
+      <img
+        src="./Gambar/Lambo Aventador.webp"
+        alt="Another lambo"
+        width="250px"
+        height="250px"
+      />
+    </div>
+
+    <figure>
+      <img src="./Gambar/Lambo Aventador.webp" alt="Lambo" width="300px" />
+
+      <figcaption>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Molestiae,illo!
+      </figcaption>
+    </figure>
+
+    <form action="">
+      <input type="text" placeholder="type your name">
+      <input type="password" placeholder="type your pass">
+      <input type="email" placeholder="type your email">
+      <input type="date" placeholder="type your birthday">
+      <input type="file" placeholder="upload image">
+      <input type="checkbox"> Male 
+      <input type="checkbox"> Female
+      <input type="radio">Graduate
+      <input type="radio">Not Graduate
+      
+      <select>
+        <option>Jakarta</option>
+        <option>Bandung</option>
+        <option>Makassar</option>
+        <option>Banten</option>
+        <option>Semarang</option>
+      </select>
+
+      <fieldset>
+        <legend>Preference</legend>
+        <label>City</label>
+
+        <select>
+          <option value="">city</option>
+          <option value="">Bogor</option>
+          <option value="">Tangsel</option>
+        </select>
+      </fieldset>
+      <button>Submit</button>
+    </form>
+  </body>
+</html>
