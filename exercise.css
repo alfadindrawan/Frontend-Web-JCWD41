@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+html {
+  background-color: #f2eae2;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 343px;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.9);
+}
+
+.content {
+  padding: 24px;
+}
+
+.parfume-img {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+
+}
+
+.parfume {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 5px;
+  margin: 0px;
+}
+
+.title {
+  font-family: Fraunces;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  margin: 0px;
+  padding: 15px 0px 15px 0px;
+}
+
+.description {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 23px;
+  letter-spacing: 0px;
+  margin: 0px;
+  padding-top: 10px;
+  background-color: #F4F0EB;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.price {
+  font-family: Fraunces;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 0px;
+}
+
+.new-price {
+  color: #3d8168;
+}
+.old-price {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 23px;
+  letter-spacing: 0px;
+  text-decoration-line: line-through;
+  padding-left: 20px;
+}
+
+.btn {
+  width: 100%;
+  height: 56px;
+  background: #3d8168;
+  border-radius: 8px;
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 14px;
+  line-height: 23px;
+  letter-spacing: 0px;
+  color: #ffffff;
+  opacity: 1;
+}
+
+.cart-img {
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+}
