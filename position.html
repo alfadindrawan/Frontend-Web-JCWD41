@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+
+    <link rel="stylesheet" href="position.css">
+</head>
+<body>
+     <!-- 
+        RELATIVE
+        Elemen tetap berada dalam alur normal dokumen, 
+        tetapi bisa digeser relatif terhadap posisi aslinya.
+
+        🔹 Karakteristik
+            > Masih mempertahankan ruang aslinya
+            > Harus menggunakan top/left/right/bottom
+            > Sering di jadikan referensi parent untuk position absolute
+    -->
+    <div id="container">
+      <div>Box-01</div>
+      <div>Box-02</div>
+      <div>Box-03</div>
+    </div>
+
+    <!-- 
+        ABSOLUTE
+        Elemen keluar dari posisi normal dan 
+        diposisikan relatif terhadap parent terdekat 
+        yang memiliki position selain static.    
+
+        🔹 Karakteristik
+            > Tidak mempertahankan ruang asli nya (keluar dari normal flow)
+            > Bisa dikontrol penuh dengan top, left, dll
+            > Jika tidak ada parent ber-position non-static → relatif ke <body>
+    -->
+    <div id="wrapper">
+      <div>Box-01</div>
+      <div>Box-02</div>
+      <div>Box-03</div>
+    </div>
+
+     <!-- 
+        FIXED
+        Elemen diposisikan relatif terhadap viewport (layar browser).
+
+        🔹 Karakteristik
+            > Tidak terpengaruh scroll
+            > Selalu berada di posisi yang sama di layar
+            > Keluar dari normal flow
+    -->
+    <nav id="navbar">
+        
+    </nav>
+</body>
+</html>
