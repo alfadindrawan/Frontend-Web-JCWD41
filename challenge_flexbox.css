@@ -1,0 +1,38 @@
+#wrapper > div {
+  border: 1px solid black;
+}
+
+img {
+  width: 100%;
+}
+
+#label-sale{
+    background-color: red;
+    padding: 10px 15px; 
+    color: white; 
+    position: absolute;
+    top: 5px; 
+    right: 5px; 
+}
+
+/* Laptop */
+#wrapper {
+  display: grid;
+  height: 50vh;
+  gap: 10px;
+  grid-template-columns: repeat(1, 1fr);
+}
+
+/* mobile */
+@media screen and (min-width: 480px) {
+  #wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* tablet */
+@media screen and (min-width: 769px) {
+  #wrapper {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

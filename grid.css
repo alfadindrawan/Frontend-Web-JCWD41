@@ -1,0 +1,49 @@
+#wrapper01{
+    height: 100vh; /* Tinggi maximal height viewport */
+    display: grid;
+    grid-template-columns: 50% 1fr 1fr 1fr 1fr; /* ukuran agar sama besar */
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+
+#wrapper01 > div:nth-child(odd){
+    background-color: salmon;
+}
+
+#wrapper01 > div:nth-child(even){
+    background-color: plum;
+}
+
+#container01{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+
+#container01 > div:nth-child(odd){
+    background-color: green;
+}
+
+#container01 > div:nth-child(even){
+    background-color: yellow;
+}
+
+#container01 > #child01{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}   
+
+#container01 > #child08{
+    grid-column: 4/7; /* mempersingkat start and end */
+}
+
+
+#container03{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}

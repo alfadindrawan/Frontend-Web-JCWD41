@@ -1,0 +1,44 @@
+/* Mobile First Approach */
+/* Mobile: 0px-480px */
+#title01{
+    color: green;
+}
+
+/* Tablet: 481px-769px */
+
+@media screen and (min-width: 481px) {
+    #title01{
+        color: blue; 
+    }
+}
+
+/* Small/Laptop: 769px-1024px */
+@media screen and (min-width: 769px) {
+    #title01{
+        color: yellow;
+    }
+}
+
+
+/* Desktop First Approach */
+#title02{
+    color: red;
+}
+
+@media screen and (max-width: 1024px) {
+    #title02{
+        color: green; 
+    }
+}
+
+@media screen and (max-width: 768px){
+    #title02{
+        color: yellow
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #title02{
+        color: gray;
+    }
+}
