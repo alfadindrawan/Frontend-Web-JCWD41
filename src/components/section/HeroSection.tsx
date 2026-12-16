@@ -1,4 +1,6 @@
 import React from "react";
+import ProfileImage from '../../assets/GambarProfile.png'
+import { Link } from "react-router";
 
 export default function HeroSection() {
   return (
@@ -6,19 +8,18 @@ export default function HeroSection() {
       <div className="hero-container">
         {/* Layout untuk gambar orang */}
         <div className="hero-media">
-          <img src="" alt="Foto profil di bagian hero" className="hero-image" />
+          <img src={ProfileImage} alt="Foto profil di bagian hero" className="hero-image" />
         </div>
 
         {/* Layout untuk judul/konten hero */}
         <div className="hero-content">
           <span className="hero-badge">HELLO!</span>
-          <h1 className="hero-title">I&apos;m Jack Norton, a web Designer</h1>
+          <h1 className="hero-title">I&apos;m Alfad Indrawan, a Software Engineer</h1>
           <p className="hero-credit">
             IMAGE FROM <a href="#credit">FREEPIK</a>
           </p>
-          <a href="#profile" className="btn btn-dark">
-            READ MORE
-          </a>
+
+          <Link to='/login' className="btn btn-dark">READ MORE</Link>
         </div>
       </div>
     </section>
