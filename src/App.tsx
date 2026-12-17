@@ -3,6 +3,7 @@ import HeroSection from "./components/section/HeroSection";
 import ProfileSection from "./components/section/ProfileSection";
 import { createBrowserRouter, Outlet, RouterProvider } from "react-router";
 import "./App.css";
+import About from "./pages";
 
 function Layout() {
   return (
@@ -34,6 +35,10 @@ const router = createBrowserRouter([
         element: <ProfileSection />,
       },
     ],
+  },
+  {
+    path: "about",
+    element: <About />,
   },
 ]);
 
